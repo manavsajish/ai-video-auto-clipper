@@ -20,15 +20,15 @@ An AI-assisted video clipping and editing workflow designed to transform 1–2 h
 
 ---
 
-### 🚀 Quick Start
+### 📌 Project Status & Roadmap
+- [x] Core Gemini AI viral hook-extraction prompt pipeline
+- [x] WebCodecs & FFmpeg native-aspect, caption-free export workflow
+- [ ] Strip local environment configs & push source code to repository
+- [ ] Package standalone macOS `.dmg` release
 
-#### 1. Prerequisites
-- **Node.js** (v18+)
-- **FFmpeg** installed locally (`brew install ffmpeg` on macOS)
-- A **Google Gemini API Key**
+---
 
-#### 2. Installation
-```bash
-git clone [https://github.com/YOUR_USERNAME/ai-video-auto-clipper.git](https://github.com/YOUR_USERNAME/ai-video-auto-clipper.git)
-cd ai-video-auto-clipper
-npm install
+### 🏗️ How It Works (Architecture)
+1. **Transcript & Brief Ingestion:** Feeds long-form video context and creator guidelines into **Google Gemini** to identify high-retention timestamps.
+2. **Non-Destructive Cutting:** Slices exact intervals via **FFmpeg** and **WebCodecs** without forcing auto-captions or aspect-ratio crops.
+3. **Creator-Ready Output:** Exports raw MP4 clips ready for finishing in CapCut, Descript, or Remotion.
